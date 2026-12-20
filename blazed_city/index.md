@@ -4,6 +4,7 @@
 This is the virtual home of the Blazed Nation, a micronation of federated digital property.
 
 ## Explore the Blazed Nation
+* [Play the Game](https://play.blazed.city/)
 * [National Forum](https://www.facebook.com/groups/blazedforum)
 * [Blazed Government](government)  ([GitHub](https://github.com/blazed-nation/blz-gov))
 * [Woodrow Financial](https://github.com/blazed-nation/woodrow)

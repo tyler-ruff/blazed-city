@@ -68,6 +68,7 @@ extra:
 # Page tree
 nav:
   - "Home": "index.md"
+  - "Play Game": "https://play.blazed.city/"
   - "Government":
       - "Intro": "government/index.md"
       - "Constitution": "government/constitution.md"
